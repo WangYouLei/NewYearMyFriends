@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: '霞鹜文楷', 'HarmonyOS Sans SC', 'Inter', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #F9F7F2 0%, #E8E5E0 100%);
+  min-height: 100vh;
+  color: #333333;
+}
+
+#app {
+  min-height: 100vh;
+}
